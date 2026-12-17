@@ -24,7 +24,7 @@ img{max-width:100%}
 .lam{display:inline-block;transform:scaleY(-1)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px}
 .mark{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none}
-.mark svg{width:38px;height:38px}
+.mark svg{width:50px;height:50px;flex:none}
 .mark .cap{font-size:14px}
 .links{display:flex;gap:22px;flex-wrap:wrap;justify-content:flex-end}
 .links a{font-family:var(--util);font-size:11px;font-weight:300;letter-spacing:.16em;text-transform:uppercase;color:inherit;text-decoration:none;opacity:.85}
@@ -717,7 +717,7 @@ footer a{color:inherit}
   #h7 .nav .links{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:18px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
   #h7 .nav .links::-webkit-scrollbar{display:none}
   #h7 .nav .links a{white-space:nowrap;font-size:10.5px}
-  #h7 .nav .mark svg{width:30px;height:30px}
+  #h7 .nav .mark svg{width:40px;height:40px}
 }
 /* the page's own overflow setting stops a sticky bar, so the bar is fixed and the page starts below it */
 #h7 .nav{position:fixed;left:0;right:0;top:0}
